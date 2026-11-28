@@ -1,0 +1,5 @@
+import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from "lucide-react";
+
+export default function Contact() {
+  return <section className="contact-section section-pad" id="contact"><div className="container contact-inner"><div className="contact-copy"><div className="eyebrow light-eyebrow">Come say hello</div><h2>Good food is<br /><em>closer than you think.</em></h2><p>Visit us in the heart of Sana'a or reach out — our team is always happy to help.</p><a className="button button-light" href="mailto:hello@sharjahmall.example">Send us a note <ArrowUpRight size={17} /></a></div><div className="contact-details"><div className="detail-item"><span><MapPin size={18} /></span><div><strong>Find us</strong><p>Sharjah Mall<br />Sana'a, Taiz Street, Yemen</p></div></div><div className="detail-item"><span><Clock3 size={18} /></span><div><strong>Opening hours</strong><p>Every day<br />8:00 AM — 10:00 PM</p></div></div><div className="detail-item"><span><Phone size={18} /></span><div><strong>Call us</strong><p>+967 1 234 567<br />hello@sharjahmall.example</p></div></div></div></div></section>;
+}
